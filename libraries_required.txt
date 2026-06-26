@@ -1,0 +1,9 @@
+MFRC522 by GithubCommunity
+
+RF24 by TMRh20
+
+LiquidCrystal I2C by Frank de Brabander
+
+SPI (Built-in)
+
+Wire (Built-in)

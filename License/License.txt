@@ -1,0 +1,11 @@
+Copyright © 2026 Tanvi Nandkumar Shinde and Co-Inventors.
+
+This repository is provided for educational, academic, and portfolio purposes only.
+
+The associated invention is covered by the published Indian Patent:
+
+Title: Gesture-Controlled Smart Cart with Automated Billing and Real-Time Item Tracking
+
+Patent rights remain with the respective inventor(s) and owner(s). No patent license or other intellectual property rights are granted through this repository.
+
+Unauthorized commercial use, reproduction, or distribution of the patented invention may be subject to applicable intellectual property laws.
