@@ -69,19 +69,19 @@ The project aims to reduce checkout time while providing a more convenient and i
 
 ### Prototype
 
-![Prototype](Images/Prototype photo.jpg)
+![Prototype](Images/Prototype%20photo.jpg)
 
 ### Billing Circuit
 
-![Billing Circuit](Circuit_Diagrams/Billing Cart wiring diagram.png)
+![Billing Circuit](Circuit_Diagrams/Billing%20Cart%20wiring%20diagram.jpg)
 
 ### Receiver Circuit
 
-![Receiver Circuit](Circuit_Diagrams/Receiver wiring diagram.png)
+![Receiver Circuit](Circuit_Diagrams/Receiver%20wiring%20diagram.jpg)
 
 ### Transmitter Circuit
 
-![Transmitter Circuit](Circuit_Diagrams/Transmitter wiring diagram.png)
+![Transmitter Circuit](Circuit_Diagrams/Transmitter%20wiring%20diagram.jpg)
 
 ---
 
