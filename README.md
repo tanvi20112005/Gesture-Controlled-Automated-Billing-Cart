@@ -65,6 +65,25 @@ The project aims to reduce checkout time while providing a more convenient and i
 * Battery Pack
 
 ---
+## Project Images
+
+### Prototype
+
+![Prototype](Images/Prototype.jpg)
+
+### Billing Circuit
+
+![Billing Circuit](Circuit_Diagrams/Billing_Circuit.png)
+
+### Receiver Circuit
+
+![Receiver Circuit](Circuit_Diagrams/Receiver_Circuit.png)
+
+### Transmitter Circuit
+
+![Transmitter Circuit](Circuit_Diagrams/Transmitter_Circuit.png)
+
+---
 
 # Repository Structure
 
